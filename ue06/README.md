@@ -31,5 +31,5 @@ Alle Aufgaben bearbeiten Sie allein. `fall.md` lesen Sie nur; ändern Sie
 dort nichts.
 
 > [!IMPORTANT]
-> Für diese Übung gibt es 1 Bonuspunkt. Diesen erhält nur, wer bis zur
+> Für diese Übung gibt es 2 Bonuspunkte. Diese erhält nur, wer bis zur
 > Frist im Moodle-Kurs selbst einen Pull Request mit Inhalten gestellt hat.
